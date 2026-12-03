@@ -1,7 +1,7 @@
 {
   "name": "grill",
   "description": "grill-me and grilling skills: a relentless interview that stress-tests a plan, decision, or design through AskUserQuestion rounds.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Suolumi"
   },
