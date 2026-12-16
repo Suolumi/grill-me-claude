@@ -12,7 +12,7 @@ Both skills come from Matt Pocock's [mattpocock/skills](https://github.com/mattp
 
 - Each round of questions goes through `AskUserQuestion` instead of a numbered plain-text list, with the recommended answer first and marked "(Recommended)". Rounds larger than the tool's 4-question limit are split across parallel calls.
 - Text typed into the "Other" box counts as a settled answer. Options are never worded as deferrals ("let me explain").
-- Design decisions (UI, layout, code/config/API shape) get a `preview` on every option for side-by-side comparison, and the chosen option's notes field is read as part of the answer. Other decisions have no previews.
+- Design decisions (UI, layout, code/config/API shape) get their mockups or snippets printed in the chat, one block per option, before the question is asked; the question tool itself has no previews in the terminal.
 - If the user rejects the `AskUserQuestion` call itself, ask before falling back to plain text.
 
 ## Install
